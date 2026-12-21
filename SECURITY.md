@@ -8,7 +8,7 @@ We run a coordinated vulnerability disclosure program. Use one of the channels b
 
 ### Private reporting channels
 
-- **Email:** security@stellar.app (encrypt to the published security PGP key when the report contains sensitive exploit details or user data)
+- **Email:** security@ajosave.app (encrypt to the published security PGP key when the report contains sensitive exploit details or user data)
 - **GitHub Security Advisories:** open a private vulnerability report via the repository's *Security* tab → *Report a vulnerability*. This creates a draft advisory visible only to maintainers.
 
 Use whichever channel you prefer. Do not discuss a vulnerability in public (issues, pull requests, Discord, or social media) before an agreed fix date.
@@ -81,9 +81,15 @@ We consider security research conducted in good faith and in line with this poli
 
 Vulnerabilities in Ajosave's direct dependencies should be reported here as well when a fix requires an application-level change (for example a pinned version that cannot be upgraded without a code change). Include the dependency name, affected version range, and the upstream advisory link.
 
+### Bug Bounty
+
+Ajosave does **not** currently operate a paid bug bounty program. We do not offer monetary rewards for vulnerability reports at this time, and we cannot guarantee a reward for any submission.
+
+We are still grateful for responsible disclosures and will credit reporters in the published advisory and in our acknowledgements (unless they opt out). If a paid bug bounty program is introduced in the future, its scope, reward tiers, and eligibility rules will be documented in this section before it takes effect.
+
 ### Questions
 
-Questions about this policy, the severity of a finding, or the disclosure timeline can be sent to security@stellar.app. We are happy to work with you on a coordinated schedule.
+Questions about this policy, the severity of a finding, or the disclosure timeline can be sent to security@ajosave.app. We are happy to work with you on a coordinated schedule.
 
 ## Smart Contract Audits
 

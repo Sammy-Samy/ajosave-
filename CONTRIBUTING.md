@@ -8,6 +8,10 @@ Thanks for your interest in contributing! This guide covers the basics.
 2. Install dependencies (see the project README).
 3. Create a feature branch off `main`.
 
+## Frontend real-time integration
+
+If you are adding or changing real-time features (WebSocket events, hooks, live UI updates), see the [Real-Time Integration Guide](docs/realtime-integration-guide.md). It walks through defining a new event type, emitting it from the server, subscribing in a hook, and updating the UI, along with reconnection and error handling patterns.
+
 ## Commit hooks
 
 This repository uses [Husky](https://typicode.github.io/husky/) to run checks before you commit. The pre-commit hook runs [Gitleaks](https://github.com/gitleaks/gitleaks) to scan staged changes for secrets (API keys, tokens, credentials).
